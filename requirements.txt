@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+scipy
+opencv-python
+torch
+tqdm
+pathfinding
+seaborn
+scikit-learn
+joblib
+requests
+clint

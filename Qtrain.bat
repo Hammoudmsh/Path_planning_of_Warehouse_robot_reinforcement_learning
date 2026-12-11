@@ -1,0 +1,2 @@
+python train.py --EPSILON 0.001 --DISCOUNT_FACTOR 0.9 --LEARNING_RATE 0.2 --EPISODS_NUM 2500 --MAP_NAME maps/map010x10.txt --GOAL 8 9
+pause
